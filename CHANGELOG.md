@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.3](https://github.com/NevaMind-AI/memU/compare/v1.1.2...v1.1.3) (2026-01-09)
+
+
+### Bug Fixes
+
+* default embed size ([#192](https://github.com/NevaMind-AI/memU/issues/192)) ([144fd32](https://github.com/NevaMind-AI/memU/commit/144fd32cfd6917b08f29cf56f251f239c360d2ae))
+
 ## [1.1.2](https://github.com/NevaMind-AI/memU/compare/v1.1.1...v1.1.2) (2026-01-08)
 
 
